@@ -1,0 +1,13 @@
+{
+  "appId": "np.com.dikchishabakery.app",
+  "appName": "Dikchisha Bakery",
+  "webDir": "www",
+  "server": {
+    "url": "https://www.dikchishabakery.com.np/?source=app",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#FAF5ED"
+  }
+}
